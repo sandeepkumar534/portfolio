@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sandeep's Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>Sandeep's Portfolio</h1>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <div class="about-grid">
+        <img src="profile.jpg" alt="Photo of Sandeep" class="profile-pic">
+        <div>
+          <h2>About Me</h2>
+          <p>Hello! I’m Sandeep, a web developer passionate about creating interactive and accessible websites. I love building responsive experiences that look great on every screen.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=1200&q=80" alt="Screenshot of Project One" class="project-img">
+          <div class="project-copy">
+            <h3>Project One</h3>
+            <p>A responsive website built with HTML, CSS, and JavaScript. The design adapts smoothly across desktop, tablet, and mobile devices.</p>
+            <button onclick="showDetails('Project One')">View Details</button>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" alt="Screenshot of Project Two" class="project-img">
+          <div class="project-copy">
+            <h3>Project Two</h3>
+            <p>An interactive app using APIs and dynamic content to deliver personalized experiences. Designed with modern UI and responsive behavior.</p>
+            <button onclick="showDetails('Project Two')">View Details</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+<section id="contact">
+<h2>Contact Me</h2>
+<form id="contactForm">
+<label for="name">Name:</label>
+<input type="text" id="name" required>
+
+<label for="email">Email:</label>
+<input type="email" id="email" required>
+
+<label for="message">Message:</label>
+<textarea id="message" required></textarea>
+
+<button type="submit">Send</button>
+</form>
+</section>
+</main>
+
+<footer>
+<p>&copy; 2026 Sandeep. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
